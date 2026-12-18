@@ -92,9 +92,9 @@ Para mim, tecnologia é investigar o problema com calma, conectar conhecimentos 
 
 ---
 
-## ✦ `04` — Projetos e iniciativas
+## ✦ `04` — projetos e iniciativas
 
-<sub>Projeto publicado neste GitHub em destaque. Os demais são citados pelo trabalho realizado e nem todos estão publicados aqui.</sub>
+<sub>Projetos publicados neste GitHub em destaque. Os demais são citados pelo trabalho realizado e nem todos estão publicados aqui.</sub>
 
 <table>
 <tr>
@@ -115,6 +115,23 @@ Painel em Python e Streamlit que analisa logs de autenticação e detecta força
 </td>
 <td width="50%" valign="top">
 
+### ⋆ Modbus Anomaly Detector
+
+<a href="https://github.com/Manu11000/modbus-anomaly-detector">
+  <img src="https://img.shields.io/badge/IOT%20%2F%20ciberseguran%C3%A7a-detec%C3%A7%C3%A3o%20industrial-7C5CBF?style=flat" alt="IOT e cibersegurança, detecção industrial"/>
+</a>
+
+Detector de anomalias em sensores industriais e comandos Modbus, com seis regras baseadas nos limites físicos do processo: sensor congelado, salto impossível, valor fora da faixa, deriva lenta, desvio estatístico e rajada de escrita. Painel interativo em Streamlit, com um gráfico para cada sensor e mapeamento para o MITRE ATT&CK for ICS.
+
+**Foco:** IOT · Modbus · detecção de anomalias · Python · Streamlit
+
+**[Ver o repositório →](https://github.com/Manu11000/modbus-anomaly-detector)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### ⋆ Teluric
 
 <img src="https://img.shields.io/badge/Global%20Solution%20FIAP-Space%20Connect%202026.1-7C5CBF?style=flat" alt="Global Solution FIAP Space Connect 2026.1"/>
@@ -124,8 +141,6 @@ Solução colaborativa de validação ambiental que conecta tecnologias da econo
 **Foco:** tecnologia espacial · dados geoespaciais · monitoramento ambiental
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ⋆ AEON
@@ -137,20 +152,9 @@ Plataforma de gestão da cadeia de mobilidade urbana que conecta infraestrutura,
 **Foco:** desenvolvimento de software · integração de APIs · mobilidade urbana
 
 </td>
-<td width="50%" valign="top">
-
-### ⋆ OSight
-
-<img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-auditoria%20de%20firewall-7C5CBF?style=flat" alt="Cibersegurança e auditoria de firewall"/>
-
-Produto voltado à auditoria de configurações de firewall e à conformidade em cibersegurança. Atuo na análise de requisitos, na definição das funcionalidades e na organização das entregas do time de desenvolvimento.
-
-**Foco:** requisitos · firewall · conformidade · desenvolvimento assistido por IA
-
-</td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### ⋆ Monitoramento e automação com IoT
 
@@ -163,6 +167,8 @@ Pesquisa e desenvolvimento de soluções para monitoramento e automação de equ
 </td>
 </tr>
 </table>
+
+
 
 ---
 
