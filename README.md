@@ -7,7 +7,7 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:24113F,48:6D4BA8,82:A87BD6,100:F0A9C6&text=Manoela%20Oliveira&font=Sacramento&fontColor=FFF7FB&fontSize=58&fontAlignY=38&desc=%E2%9C%A6%20CYBERSECURITY%20%C2%B7%20IOT%20%C2%B7%20DATA%20%E2%9C%A6&descSize=14&descAlignY=62&animation=fadeIn"
+    src="header.svg"
     width="100%"
     alt="Manoela Oliveira — Cibersegurança, IoT e Dados"
   />
@@ -18,6 +18,10 @@
   />
 
   <br/>
+
+  <sub>✦ · ⋆ · ♡ · ⋆ · ✦</sub>
+
+  <br/><br/>
 
   <a href="https://github.com/Manu11000">
     <img src="https://img.shields.io/badge/GitHub-Manu11000-2A174D?style=flat&logo=github&logoColor=F0C6DC" alt="GitHub de Manoela Oliveira"/>
@@ -94,11 +98,26 @@ Para mim, tecnologia é investigar o problema com calma, conectar conhecimentos 
 
 ## ✦ `04` — projetos e iniciativas
 
-<sub>Projetos citados pelo trabalho realizado. Nem todos estão publicados neste GitHub.</sub>
+<sub>Projeto publicado neste GitHub em destaque. Os demais são citados pelo trabalho realizado e nem todos estão publicados aqui.</sub>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
+
+### ⋆ Auth Log Analyzer
+
+<a href="https://github.com/Manu11000/auth-log-analyzer">
+  <img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-SOC%20%2F%20blue%20team-7C5CBF?style=flat" alt="Cibersegurança, SOC e blue team"/>
+</a>
+
+Painel em Python e Streamlit que analisa logs de autenticação e detecta força bruta, credential stuffing, password spraying, sucesso após muitas falhas, viagem impossível e login fora de horário. Cada alerta traz severidade, evidência, explicação, recomendação de resposta e mapeamento para o MITRE ATT&CK, com regras testadas e limiares configuráveis.
+
+**Foco:** detecção · análise de logs · Python · Streamlit · MITRE ATT&CK
+
+**[Ver o repositório →](https://github.com/Manu11000/auth-log-analyzer)**
+
+</td>
+<td width="50%" valign="top">
 
 ### ⋆ Teluric
 
@@ -108,8 +127,10 @@ Solução colaborativa de validação ambiental que conecta tecnologias da econo
 
 **Foco:** tecnologia espacial · dados geoespaciais · monitoramento ambiental
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### ⋆ AEON
 
@@ -119,10 +140,8 @@ Plataforma de gestão da cadeia de mobilidade urbana que conecta infraestrutura,
 
 **Foco:** desenvolvimento de software · integração de APIs · mobilidade urbana
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ⋆ OSight
 
@@ -132,8 +151,10 @@ Produto voltado à auditoria de configurações de firewall e à conformidade em
 
 **Foco:** requisitos · firewall · conformidade · desenvolvimento assistido por IA
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### ⋆ Monitoramento e automação com IoT
 
@@ -143,8 +164,8 @@ Pesquisa e desenvolvimento de soluções para monitoramento e automação de equ
 
 **Foco:** Arduino · C/C++ · RS-485 · Modbus · testes e validação
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ---
@@ -152,8 +173,8 @@ Pesquisa e desenvolvimento de soluções para monitoramento e automação de equ
 ## ✦ `05` — projetos de extensão
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 <img src="https://img.shields.io/badge/PESQUISA%20%26%20DESENVOLVIMENTO-7C5CBF?style=flat" alt="Pesquisa e desenvolvimento"/>
 
@@ -166,8 +187,8 @@ Pesquisa e desenvolvimento de soluções para monitoramento e automação de equ
 - Monitoramento de boilers, tanques e outros equipamentos industriais.
 - Testes, validação e integração de hardware e software, com Arduino e C/C++.
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 <img src="https://img.shields.io/badge/REQUISITOS%20%26%20CIBERSEGURAN%C3%87A-7C5CBF?style=flat" alt="Requisitos e cibersegurança"/>
 
@@ -180,8 +201,8 @@ Pesquisa e desenvolvimento de soluções para monitoramento e automação de equ
 - Tradução das necessidades de analistas de segurança em requisitos técnicos e funcionais.
 - Aplicação de conhecimentos em inteligência artificial e cibersegurança na concepção e na validação do produto.
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ---
