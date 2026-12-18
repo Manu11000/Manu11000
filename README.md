@@ -1,297 +1,269 @@
 <!--
   Manoela Oliveira | GitHub Profile
-  Visual: Midnight Purple · Minimalist · Futuristic
+  Visual: Lavender Dusk · fofo, moderno e sofisticado
+  Paleta: ameixa profunda, violeta, lavanda e rosa blush
 -->
 
 <div align="center">
 
-  <!-- BANNER -->
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:09060F,45:210C38,100:6C35A3&text=Manoela%20Oliveira&font=Sacramento&fontColor=F4ECFF&fontSize=48&fontAlignY=43&desc=CYBERSECURITY%20%2F%20IoT%20%2F%20DATA%20ANALYTICS&descSize=13&descAlignY=72&animation=fadeIn"
-  width="100%"
-  alt="Manoela Oliveira — Cybersecurity, IoT and Data Analytics"
-/>
-
-  <br/>
-
-  <!-- TYPING ANIMATION -->
-  <a href="https://github.com/Manu11000">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3000&pause=1000&color=C9A7FF&center=true&vCenter=true&width=650&height=50&lines=Estudante+de+Sistemas+de+Informação;Cibersegurança;Internet+das+Coisas+%28IoT%29;Análise+de+Dados"
-      alt=""
-    />
-  </a>
-
-  <br/>
-
-  <a href="https://github.com/Manu11000">
-    <img src="https://img.shields.io/badge/GitHub-Manu11000-17121F?style=flat-square&logo=github&logoColor=C9A7FF" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/manoela-oliveira-1a471b221/">
-    <img src="https://img.shields.io/badge/LinkedIn-Manoela%20Oliveira-17121F?style=flat-square&logo=linkedin&logoColor=C9A7FF" alt="LinkedIn"/>
-  </a>
-
-</div>
-
-<br/>
-
-## `01` — Sobre mim
-
-Sou estudante de **Sistemas de Informação na FIAP**, com formação técnica em Automação Industrial pelo IFBA.
-
-Minha trajetória conecta tecnologia, dados e automação. Tenho experiência profissional com validação, padronização e organização de dados mestres, além de participar de iniciativas voltadas à aplicação de inteligência artificial nos processos.
-
-Também participo de projetos de pesquisa e desenvolvimento em IoT e de iniciativas voltadas à cibersegurança, incluindo a concepção de um produto para auditoria de configurações de firewall e conformidade em segurança.
-
-Gosto de explorar diferentes áreas da tecnologia, conectar conhecimentos e transformar necessidades em soluções que façam sentido na prática.
-
-Meus principais interesses são:
-
-- **Análise de dados e automação:** qualidade da informação, organização de processos e soluções em Python.
-- **Cibersegurança:** auditoria de configurações, conformidade e desenvolvimento de soluções voltadas à segurança.
-- **IoT e sistemas embarcados:** comunicação entre dispositivos, sensores e protocolos industriais.
-- **Desenvolvimento de software:** construção de aplicações, integração de sistemas e evolução da lógica de programação.
-- **Inteligência artificial:** aplicações práticas para otimização de processos e desenvolvimento de produtos.
-
-Para mim, aprender tecnologia também significa investigar problemas, fazer conexões e encontrar caminhos melhores.
-
----
-
-## `02` — Tecnologias
-
-<sub>Ferramentas que utilizo, conhecimentos em desenvolvimento e tecnologias que exploro nos meus projetos.</sub>
-
-<div align="center">
-
-### Linguagens de programação
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark" alt="Python, C, C++ e Java"/>
-
-### Sistemas, dados e desenvolvimento
-
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,mysql,sqlite,git,github,vscode,linux&theme=dark" alt="Arduino, Raspberry Pi, MySQL, SQLite, Git, GitHub, VS Code e Linux"/>
-
-### Conhecimentos complementares
-
-<img src="https://img.shields.io/badge/SQL-Consultas%20e%20dados-251438?style=flat-square&logo=databricks&logoColor=C9A7FF" alt="SQL"/>
-<img src="https://img.shields.io/badge/IoT-Sistemas%20conectados-251438?style=flat-square&logo=arduino&logoColor=C9A7FF" alt="IoT"/>
-<img src="https://img.shields.io/badge/RS--485-Comunicação%20industrial-251438?style=flat-square&logoColor=C9A7FF" alt="RS-485"/>
-<img src="https://img.shields.io/badge/Modbus-Protocolos%20industriais-251438?style=flat-square&logoColor=C9A7FF" alt="Modbus"/>
-<img src="https://img.shields.io/badge/PLC-Ladder%20básico-251438?style=flat-square&logoColor=C9A7FF" alt="PLC Ladder"/>
-<img src="https://img.shields.io/badge/Power%20BI-Análise%20de%20dados-251438?style=flat-square&logo=powerbi&logoColor=C9A7FF" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Cibersegurança-Auditoria%20e%20conformidade-251438?style=flat-square&logo=protonvpn&logoColor=C9A7FF" alt="Cibersegurança"/>
-
-</div>
-
-<sub>
-Meu contato com essas tecnologias varia entre experiência prática, conhecimentos básicos e estudos em andamento. Estou em constante evolução.
-</sub>
-
----
-
-## `03` — Projetos
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### ◈ Teluric
-
-<img src="https://img.shields.io/badge/Space%20Connect-6C35A3?style=flat-square" alt="Space Connect"/>
-
-Projeto desenvolvido para um desafio acadêmico que conecta exploração espacial, tecnologia e desafios ambientais e climáticos.
-
-**Foco:** tecnologia espacial, monitoramento ambiental e desenvolvimento de aplicações.
-
-<br/>
-
-<a href="https://github.com/vxnesv/Teluric">
-  <img src="https://img.shields.io/badge/Ver%20repositório-20132D?style=flat-square&logo=github&logoColor=C9A7FF" alt="Ver repositório Teluric"/>
-</a>
-
-    </td>
-    <td width="50%" valign="top">
-
-### ◈ AEON
-
-<img src="https://img.shields.io/badge/Mobilidade%20Inteligente-6C35A3?style=flat-square" alt="Mobilidade inteligente"/>
-
-Plataforma de gestão da cadeia de mobilidade urbana que busca conectar infraestrutura, transportes e comércio local.
-
-A proposta utiliza recursos de localização, rotas e informações sobre estabelecimentos para auxiliar a experiência de deslocamento e a descoberta de produtos e serviços.
-
-**Foco:** desenvolvimento de software, integração de APIs e mobilidade urbana.
-
-<br/>
-
-<a href="https://github.com/paulacarregal/aeon-flutter/tree/main">
-  <img src="https://img.shields.io/badge/Ver%20repositórios-20132D?style=flat-square&logo=github&logoColor=C9A7FF" alt="Ver repositórios"/>
-</a>
-
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-
-### ◈ Monitoramento e automação com IoT
-
-<img src="https://img.shields.io/badge/P%26D-6C35A3?style=flat-square" alt="Pesquisa e desenvolvimento"/>
-
-Pesquisa e desenvolvimento de soluções para monitoramento e automação de equipamentos da rede hoteleira, envolvendo comunicação entre dispositivos e integração de hardware e software.
-
-**Tecnologias exploradas**
-
-<img src="https://img.shields.io/badge/ESP32-20132D?style=flat-square&logo=espressif&logoColor=C9A7FF" alt="ESP32"/>
-<img src="https://img.shields.io/badge/Arduino-20132D?style=flat-square&logo=arduino&logoColor=C9A7FF" alt="Arduino"/>
-<img src="https://img.shields.io/badge/RS--485-20132D?style=flat-square&logoColor=C9A7FF" alt="RS-485"/>
-<img src="https://img.shields.io/badge/Modbus-20132D?style=flat-square&logoColor=C9A7FF" alt="Modbus"/>
-
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## `04` — Experiência acadêmica e pesquisa
-
-<table>
-  <tr>
-    <td width="100%" valign="top">
-
-<img src="https://img.shields.io/badge/PESQUISA%20%26%20DESENVOLVIMENTO-6C35A3?style=flat-square" alt="Pesquisa e desenvolvimento"/>
-
-### Pesquisadora em Desenvolvimento de Soluções IoT
-
-**Grupo de Pesquisa e Desenvolvimento (P&D) — Unify**
-
-- Desenvolvimento de soluções de IoT para monitoramento e automação de equipamentos da rede hoteleira.
-- Implementação de comunicação entre dispositivos utilizando RS-485.
-- Participação no desenvolvimento de soluções para monitoramento de boilers, tanques e outros equipamentos industriais.
-- Colaboração em testes, validação e integração de hardware e software em projetos de pesquisa.
-
-    </td>
-  </tr>
-  <tr>
-    <td width="100%" valign="top">
-
-<img src="https://img.shields.io/badge/REQUISITOS%20%26%20CYBERSECURITY-6C35A3?style=flat-square" alt="Requisitos e cibersegurança"/>
-
-### Analista de Requisitos — OSight
-
-**Omni Security Ltda.**
-
-Atuação na definição de um produto de auditoria de configurações de firewall e conformidade em cibersegurança.
-
-- Atuação na definição do produto OSight e de suas funcionalidades.
-- Gestão do projeto, organizando prioridades, cronograma e acompanhamento das entregas do time de desenvolvimento.
-- Tradução das necessidades de analistas de segurança em requisitos técnicos e funcionais.
-- Aplicação de conhecimentos em inteligência artificial e cibersegurança na concepção de funcionalidades e na validação do produto.
-
-    </td>
-  </tr>
-</table>
-
----
-
-## `05` — Prêmios e reconhecimentos
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/1º%20LUGAR-6C35A3?style=for-the-badge&logo=starship&logoColor=white" alt="Primeiro lugar"/>
-
-### Global Solution FIAP 2026
-
-**Projeto Teluric · Space Connect**
-
-Primeiro lugar conquistado em equipe no desafio acadêmico da FIAP, voltado à economia espacial e aos desafios ambientais e climáticos.
-
-<br/>
-
-<a href="https://github.com/vxnesv/Teluric">
-  <img src="https://img.shields.io/badge/Explorar%20Teluric-20132D?style=flat-square&logo=github&logoColor=C9A7FF" alt="Explorar Teluric"/>
-</a>
-
-</div>
-
----
-
-## `06` — GitHub em números
-
-<div align="center">
-
   <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Manu11000&show_icons=true&hide_border=true&bg_color=0D0915&title_color=C9A7FF&icon_color=A875E8&text_color=E8DFF5&ring_color=A875E8"
-    alt=""
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:24113F,48:6D4BA8,82:A87BD6,100:F0A9C6&text=Manoela%20Oliveira&font=Sacramento&fontColor=FFF7FB&fontSize=58&fontAlignY=38&desc=%E2%9C%A6%20CYBERSECURITY%20%C2%B7%20IOT%20%C2%B7%20DATA%20%E2%9C%A6&descSize=14&descAlignY=62&animation=fadeIn"
+    width="100%"
+    alt="Manoela Oliveira — Cibersegurança, IoT e Dados"
   />
 
   <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=8B5BC2&center=true&vCenter=true&width=680&height=42&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+%E2%9C%A6+FIAP;Ciberseguran%C3%A7a+%C2%B7+IoT+%C2%B7+Dados;Construindo+solu%C3%A7%C3%B5es+com+curiosidade+e+c%C3%B3digo"
+    alt="Estudante de Sistemas de Informação, cibersegurança, IoT e dados"
+  />
+
+  <br/>
+
+  <a href="https://github.com/Manu11000">
+    <img src="https://img.shields.io/badge/GitHub-Manu11000-2A174D?style=flat&logo=github&logoColor=F0C6DC" alt="GitHub de Manoela Oliveira"/>
+  </a>
+  <a href="https://www.linkedin.com/in/manoela-oliveira-1a471b221/">
+    <img src="https://img.shields.io/badge/LinkedIn-Manoela%20Oliveira-2A174D?style=flat&logo=linkedin&logoColor=F0C6DC" alt="LinkedIn de Manoela Oliveira"/>
+  </a>
+
+</div>
+
+<br/>
+
+## ✦ `01` — sobre mim
+
+Olá! Eu sou **Manoela** ♡
+
+Sou estudante de **Sistemas de Informação na FIAP**, com formação técnica em **Automação Industrial pelo IFBA**. Meu caminho mistura software, dados, automação e segurança, e é justamente nessa conexão entre áreas que eu gosto de trabalhar.
+
+Fora da faculdade, participo de projetos de extensão em pesquisa e desenvolvimento em **IoT** e em um projeto voltado à **auditoria de configurações de firewall e conformidade em cibersegurança**.
+
+Para mim, tecnologia é investigar o problema com calma, conectar conhecimentos diferentes e transformar uma necessidade real em uma solução que faça sentido na prática.
+
+<div align="center">
+
+| ♡ o que me move | ✦ onde atuo | ☁ o que estou construindo |
+| :--- | :--- | :--- |
+| Curiosidade, aprendizado contínuo e soluções com propósito | Dados, cibersegurança, IoT e desenvolvimento de software | Um caminho em TI que una segurança, automação e impacto real |
+
+</div>
+
+---
+
+## ✦ `02` — no que eu mergulho
+
+- **Cibersegurança:** auditoria de configurações, conformidade, fundamentos de segurança, controle de acesso e proteção de dados.
+- **Dados e automação:** qualidade da informação, organização de processos e soluções em Python.
+- **IoT e sistemas embarcados:** sensores, comunicação entre dispositivos e protocolos industriais.
+- **Desenvolvimento de software:** aplicações, integração de sistemas e evolução constante da lógica de programação.
+- **Inteligência artificial:** aplicações práticas para otimizar processos e apoiar o desenvolvimento de produtos.
+
+---
+
+## ✦ `03` — tecnologias
+
+<sub>Um retrato honesto do meu momento: parte é experiência prática, parte é conhecimento básico e parte está em estudo ativo. Estou em evolução constante.</sub>
+
+<div align="center">
+
+### linguagens
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark" alt="Python, C, C++ e Java"/>
+
+### dados, nuvem e ferramentas
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,aws,linux,git,github,vscode&theme=dark" alt="MySQL, SQLite, AWS, Linux, Git, GitHub e VS Code"/>
+
+### embarcados e IoT
+
+<img src="https://skillicons.dev/icons?i=arduino,c,cpp&theme=dark" alt="Arduino, C e C++"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SQL-consultas%20e%20dados-3B2163?style=flat&logoColor=F0C6DC" alt="SQL"/>
+<img src="https://img.shields.io/badge/Power%20BI-an%C3%A1lise%20de%20dados-3B2163?style=flat&logo=powerbi&logoColor=F0C6DC" alt="Power BI"/>
+<img src="https://img.shields.io/badge/RS--485-comunica%C3%A7%C3%A3o%20industrial-3B2163?style=flat&logoColor=F0C6DC" alt="RS-485"/>
+<img src="https://img.shields.io/badge/Modbus-protocolos%20industriais-3B2163?style=flat&logoColor=F0C6DC" alt="Modbus"/>
+<img src="https://img.shields.io/badge/PLC-Ladder%20b%C3%A1sico-3B2163?style=flat&logoColor=F0C6DC" alt="PLC Ladder"/>
+<img src="https://img.shields.io/badge/LGPD-privacidade%20e%20dados-3B2163?style=flat&logoColor=F0C6DC" alt="LGPD"/>
+<img src="https://img.shields.io/badge/Firewall-auditoria%20e%20conformidade-3B2163?style=flat&logoColor=F0C6DC" alt="Auditoria de firewall e conformidade"/>
+
+</div>
+
+---
+
+## ✦ `04` — projetos e iniciativas
+
+<sub>Projetos citados pelo trabalho realizado. Nem todos estão publicados neste GitHub.</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### ⋆ Teluric
+
+<img src="https://img.shields.io/badge/Global%20Solution%20FIAP-Space%20Connect%202026.1-7C5CBF?style=flat" alt="Global Solution FIAP Space Connect 2026.1"/>
+
+Solução colaborativa de validação ambiental que conecta tecnologias da economia espacial, dados geoespaciais e sensoriamento para promover transparência, rastreabilidade e sustentabilidade.
+
+**Foco:** tecnologia espacial · dados geoespaciais · monitoramento ambiental
+
+    </td>
+    <td width="50%" valign="top">
+
+### ⋆ AEON
+
+<img src="https://img.shields.io/badge/Mobilidade%20inteligente-plataforma%20urbana-7C5CBF?style=flat" alt="Mobilidade inteligente"/>
+
+Plataforma de gestão da cadeia de mobilidade urbana que conecta infraestrutura, transportes e comércio local, com recursos de localização, rotas e descoberta de estabelecimentos, produtos e serviços.
+
+**Foco:** desenvolvimento de software · integração de APIs · mobilidade urbana
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### ⋆ OSight
+
+<img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-auditoria%20de%20firewall-7C5CBF?style=flat" alt="Cibersegurança e auditoria de firewall"/>
+
+Produto voltado à auditoria de configurações de firewall e à conformidade em cibersegurança. Atuo na análise de requisitos, na definição das funcionalidades e na organização das entregas do time de desenvolvimento.
+
+**Foco:** requisitos · firewall · conformidade · desenvolvimento assistido por IA
+
+    </td>
+    <td width="50%" valign="top">
+
+### ⋆ Monitoramento e automação com IoT
+
+<img src="https://img.shields.io/badge/P%26D-sensores%20e%20equipamentos-7C5CBF?style=flat" alt="Pesquisa e desenvolvimento em IoT"/>
+
+Pesquisa e desenvolvimento de soluções para monitoramento e automação de equipamentos da rede hoteleira, integrando hardware, software e comunicação entre dispositivos.
+
+**Foco:** Arduino · C/C++ · RS-485 · Modbus · testes e validação
+
+    </td>
+  </tr>
+</table>
+
+---
+
+## ✦ `05` — projetos de extensão
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PESQUISA%20%26%20DESENVOLVIMENTO-7C5CBF?style=flat" alt="Pesquisa e desenvolvimento"/>
+
+### Pesquisadora em Desenvolvimento de Soluções IoT
+
+**Grupo de Pesquisa e Desenvolvimento (P&D) · Unify**
+
+- Soluções de IoT para monitoramento e automação de equipamentos da rede hoteleira.
+- Comunicação entre dispositivos utilizando RS-485.
+- Monitoramento de boilers, tanques e outros equipamentos industriais.
+- Testes, validação e integração de hardware e software, com Arduino e C/C++.
+
+    </td>
+    <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/REQUISITOS%20%26%20CIBERSEGURAN%C3%87A-7C5CBF?style=flat" alt="Requisitos e cibersegurança"/>
+
+### Analista de Requisitos · OSight
+
+**Omni Security**
+
+- Definição do produto OSight e de suas funcionalidades.
+- Organização de prioridades, cronograma e acompanhamento das entregas do time de desenvolvimento.
+- Tradução das necessidades de analistas de segurança em requisitos técnicos e funcionais.
+- Aplicação de conhecimentos em inteligência artificial e cibersegurança na concepção e na validação do produto.
+
+    </td>
+  </tr>
+</table>
+
+---
+
+## ✦ `06` — prêmios e formação complementar
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Global%20Solution%20FIAP-Space%20Connect%202026.1-7C5CBF?style=for-the-badge&logo=starship&logoColor=FFF7FB" alt="Global Solution FIAP Space Connect 2026.1"/>
+<img src="https://img.shields.io/badge/Global%20Solution%20FIAP-Citizen%20Tech%202026.2-A87BD6?style=for-the-badge&logo=starship&logoColor=FFF7FB" alt="Global Solution FIAP Citizen Tech 2026.2"/>
+
+</div>
+
+<br/>
+
+Fui premiada nas **duas edições de 2026 da Global Solution da FIAP**: a **Space Connect 2026.1**, com o projeto Teluric, e a **Citizen Tech 2026.2**, com o projeto ELORA, voltada a soluções centradas nas pessoas, conectando tecnologia, empresas, comunidades e poder público para resolver problemas reais.
+
+**Formação complementar**
+
+- Introdução à Cibersegurança · Cisco Networking Academy
+- AWS Cloud Foundations · DIO e Santander
+- LGPD · privacidade, proteção de dados e conformidade
+- Bootcamp DIO + AWS de Cibersegurança · em andamento
+
+---
+
+## ✦ `07` — GitHub em números
+
+<div align="center">
+
+  <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manu11000&layout=compact&hide_border=true&bg_color=0D0915&title_color=C9A7FF&text_color=E8DFF5&langs_count=6"
-    alt=""
+    src="https://github-readme-stats.vercel.app/api?username=Manu11000&show_icons=true&hide_border=true&bg_color=24113F&title_color=F0C6DC&icon_color=C9A7FF&text_color=F4ECFF&ring_color=F0A9C6"
+    alt="Estatísticas do GitHub de Manoela Oliveira"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manu11000&layout=compact&hide_border=true&bg_color=24113F&title_color=F0C6DC&text_color=F4ECFF&langs_count=6"
+    alt="Linguagens mais usadas por Manoela Oliveira"
   />
 
   <br/>
 
   <img
     width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Manu11000&bg_color=0D0915&color=C9A7FF&line=8B5BC2&point=E8DFF5&area=true&area_color=6C35A3&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20ao%20longo%20do%20tempo"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Manu11000&bg_color=24113F&color=F0C6DC&line=A87BD6&point=FFF7FB&area=true&area_color=7C5CBF&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20ao%20longo%20do%20tempo"
     alt="Gráfico de atividade no GitHub"
-  />
-
-  <br/>
-
-  <img
-    src="https://streak-stats.demolab.com?user=Manu11000&hide_border=true&background=0D0915&ring=A875E8&fire=C9A7FF&currStreakLabel=C9A7FF&sideLabels=E8DFF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8DAF"
-    alt=""
   />
 
 </div>
 
 ---
 
-## `07` — Vamos nos conectar?
+## ✦ `08` — vamos nos conectar?
 
 <div align="center">
 
-Tecnologia também é troca de conhecimento, colaboração e novas perspectivas.
+Tecnologia também é troca, colaboração e novas perspectivas. ♡
 
-Se você trabalha com cibersegurança, análise de dados, IoT ou desenvolvimento de software, será um prazer conectar ideias.
+Se você trabalha com cibersegurança, dados, IoT ou desenvolvimento de software, será um prazer conectar ideias.
 
 <br/>
 
 <a href="https://github.com/Manu11000">
-  <img src="https://img.shields.io/badge/GitHub-17121F?style=for-the-badge&logo=github&logoColor=C9A7FF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Manu11000-2A174D?style=for-the-badge&logo=github&logoColor=F0C6DC" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/manoela-oliveira-1a471b221/">
-  <img src="https://img.shields.io/badge/LinkedIn-17121F?style=for-the-badge&logo=linkedin&logoColor=C9A7FF" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Manoela%20Oliveira-2A174D?style=for-the-badge&logo=linkedin&logoColor=F0C6DC" alt="LinkedIn"/>
 </a>
 
-</div>
+<br/><br/>
 
-<br/>
+<sub><code>while (curiosa) { aprender(); construir(); compartilhar(); }</code></sub>
 
-<!-- FOOTER -->
-<div align="center">
+<br/><br/>
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:6C35A3,50:210C38,100:09060F&section=footer"
-    width="100%"
-    alt=""
-  />
-
-  <sub>
-    Construindo conhecimento, uma linha de código por vez.
-  </sub>
-
-  <br/>
-
-  <sub>
-    <code>Manu11000</code> · Sistemas de Informação · Salvador, BA
-  </sub>
+<sub>Construindo conhecimento, uma linha de código por vez. ✦ Salvador, BA</sub>
 
 </div>
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:F0A9C6,45:A87BD6,100:24113F&section=footer"
+  width="100%"
+  alt=""
+/>
