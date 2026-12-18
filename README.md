@@ -7,7 +7,7 @@
 <div align="center">
 
   <img
-    src="header.svg"
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:24113F,48:6D4BA8,82:A87BD6,100:F0A9C6&text=Manoela%20Oliveira&font=Sacramento&fontColor=FFF7FB&fontSize=58&fontAlignY=38&desc=%E2%9C%A6%20CYBERSECURITY%20%C2%B7%20IOT%20%C2%B7%20DATA%20%E2%9C%A6&descSize=14&descAlignY=62&animation=fadeIn"
     width="100%"
     alt="Manoela Oliveira — Cibersegurança, IoT e Dados"
   />
@@ -18,10 +18,6 @@
   />
 
   <br/>
-
-  <sub>✦ · ⋆ · ♡ · ⋆ · ✦</sub>
-
-  <br/><br/>
 
   <a href="https://github.com/Manu11000">
     <img src="https://img.shields.io/badge/GitHub-Manu11000-2A174D?style=flat&logo=github&logoColor=F0C6DC" alt="GitHub de Manoela Oliveira"/>
@@ -34,7 +30,7 @@
 
 <br/>
 
-## ✦ `01` — sobre mim
+## ✦ `01` — Sobre mim
 
 Olá! Eu sou **Manoela** ♡
 
@@ -54,7 +50,7 @@ Para mim, tecnologia é investigar o problema com calma, conectar conhecimentos 
 
 ---
 
-## ✦ `02` — no que eu mergulho
+## ✦ `02` — No que eu mergulho
 
 - **Cibersegurança:** auditoria de configurações, conformidade, fundamentos de segurança, controle de acesso e proteção de dados.
 - **Dados e automação:** qualidade da informação, organização de processos e soluções em Python.
@@ -64,7 +60,7 @@ Para mim, tecnologia é investigar o problema com calma, conectar conhecimentos 
 
 ---
 
-## ✦ `03` — tecnologias
+## ✦ `03` — Tecnologias
 
 <sub>Um retrato honesto do meu momento: parte é experiência prática, parte é conhecimento básico e parte está em estudo ativo. Estou em evolução constante.</sub>
 
@@ -96,7 +92,7 @@ Para mim, tecnologia é investigar o problema com calma, conectar conhecimentos 
 
 ---
 
-## ✦ `04` — projetos e iniciativas
+## ✦ `04` — Projetos e iniciativas
 
 <sub>Projeto publicado neste GitHub em destaque. Os demais são citados pelo trabalho realizado e nem todos estão publicados aqui.</sub>
 
@@ -170,7 +166,7 @@ Pesquisa e desenvolvimento de soluções para monitoramento e automação de equ
 
 ---
 
-## ✦ `05` — projetos de extensão
+## ✦ `05` — Projetos de extensão
 
 <table>
 <tr>
@@ -207,7 +203,7 @@ Pesquisa e desenvolvimento de soluções para monitoramento e automação de equ
 
 ---
 
-## ✦ `06` — prêmios e formação complementar
+## ✦ `06` — Prêmios e formação complementar
 
 <div align="center">
 
@@ -256,7 +252,7 @@ Fui premiada nas **duas edições de 2026 da Global Solution da FIAP**: a **Spac
 
 ---
 
-## ✦ `08` — vamos nos conectar?
+## ✦ `08` — Vamos nos conectar?
 
 <div align="center">
 
