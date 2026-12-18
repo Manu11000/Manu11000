@@ -156,19 +156,6 @@ Plataforma de gestão da cadeia de mobilidade urbana que conecta infraestrutura,
 <tr>
 <td width="50%" valign="top">
 
-### ⋆ Monitoramento e automação com IoT
-
-<img src="https://img.shields.io/badge/P%26D-sensores%20e%20equipamentos-7C5CBF?style=flat" alt="Pesquisa e desenvolvimento em IoT"/>
-
-Pesquisa e desenvolvimento de soluções para monitoramento e automação de equipamentos da rede hoteleira, integrando hardware, software e comunicação entre dispositivos.
-
-**Foco:** Arduino · C/C++ · RS-485 · Modbus · testes e validação
-
-</td>
-</tr>
-</table>
-
-
 
 ---
 
