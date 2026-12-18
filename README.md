@@ -92,7 +92,7 @@ Para mim, tecnologia é investigar o problema com calma, conectar conhecimentos 
 
 ---
 
-## ✦ `04` — projetos e iniciativas
+## ✦ `04` — Projetos e iniciativas
 
 <sub>Projetos publicados neste GitHub em destaque. Os demais são citados pelo trabalho realizado e nem todos estão publicados aqui.</sub>
 
@@ -153,8 +153,7 @@ Plataforma de gestão da cadeia de mobilidade urbana que conecta infraestrutura,
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
+</table>
 
 
 ---
